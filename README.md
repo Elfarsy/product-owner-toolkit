@@ -20,12 +20,4 @@
 
 Copy a file from [`templates/`](templates) into your wiki, or fork the repo and adapt it. Suggestions are welcome through issues.
 
----
-
-<div dir="rtl">
-
-**بالعربي:** نماذج قصيرة للمستندات اللي أي Product Owner بيكتبها كل أسبوع. انسخ، وامسح اللي مش محتاجه، وابدأ.
-
-</div>
-
 **Abdelrahman Elfarsy** · [GitHub](https://github.com/Elfarsy) · [LinkedIn](https://www.linkedin.com/in/elfarsyy/)
